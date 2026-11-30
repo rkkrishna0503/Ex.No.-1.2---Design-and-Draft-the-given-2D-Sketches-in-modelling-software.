@@ -36,7 +36,9 @@
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
- 
+ <img width="1101" height="593" alt="image" src="https://github.com/user-attachments/assets/8dd6a0ae-fd30-4451-b3e2-fda3e1344480" />
+<img width="1498" height="1050" alt="image" src="https://github.com/user-attachments/assets/f18501e7-f7b6-4a93-af92-a209b2890061" />
+
  
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
